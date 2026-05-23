@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.Python
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+# Virtualenv
+ENV/
+env/
+.venv/
+
+# Keil / MDK-ARM
+Obj/
+*.axf
+*.a35
+*.dep
+*.d
+template_*.sct
+*.ltp
+*.bak
+*.clean
+*.htm
+*.lst
+*.map
+*.mif
+*.tmp
+*.log
+*.hex
+*.bin
+*.srec
+*.axf
+
+# Temporary files
+*.swp
+*~
+Thumbs.db
+.DS_Store
